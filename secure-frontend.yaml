@@ -1,4 +1,3 @@
-@"
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
@@ -20,4 +19,3 @@ spec:
   - from:
     - ipBlock:
         cidr: 168.63.129.16/32  # IP Probe Azure (Mặc định)
-"@ | Out-File -Encoding UTF8 secure-frontend.yaml

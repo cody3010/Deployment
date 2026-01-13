@@ -1,4 +1,3 @@
-@"
 apiVersion: networking.k8s.io/v1
 kind: NetworkPolicy
 metadata:
@@ -19,4 +18,3 @@ spec:
     - podSelector:
         matchLabels:
           app: cody-frontend
-"@ | Out-File -Encoding UTF8 secure-backend.yaml

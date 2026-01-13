@@ -1,4 +1,3 @@
-@"
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -23,7 +22,7 @@ spec:
             app: frontend
       containers:
       - name: nginx-frontend
-        image: $ACRServer/cody-frontend:v1
+        image: codyregistry2026.azurecr.io/cody-frontend:v1
         ports:
         - containerPort: 80
         resources:
@@ -46,4 +45,3 @@ spec:
   ports:
   - port: 80
     targetPort: 80
-"@ | Out-File -Encoding UTF8 cody-frontend.yaml
